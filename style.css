@@ -1,0 +1,69 @@
+
+body{
+    background:#f4f6f9;
+}
+
+.status-banner{
+    background:#198754;
+    color:white;
+    border-radius:15px;
+}
+
+.pulse{
+    width:15px;
+    height:15px;
+    background:white;
+    border-radius:50%;
+    animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(1.8);
+        opacity:0;
+    }
+}
+
+.component-card{
+    transition:0.3s;
+}
+
+.component-card:hover{
+    transform:translateY(-5px);
+}
+
+.uptime{
+    display:flex;
+    gap:2px;
+}
+
+.bar{
+    flex:1;
+    height:8px;
+    border-radius:3px;
+}
+
+.green{
+    background:#198754;
+}
+
+.yellow{
+    background:#ffc107;
+}
+
+.red{
+    background:#dc3545;
+}
+
+@media(max-width:768px){
+
+    .status-banner h1{
+        font-size:1.5rem;
+    }
+
+}
